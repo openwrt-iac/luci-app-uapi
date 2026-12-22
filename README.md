@@ -1,5 +1,17 @@
 # luci-app-uapi
 
+> [!IMPORTANT]
+> This repository is archived. Since 2026-12-22, luci-app-uapi lives in
+> openwrt/luci, at
+> [`applications/luci-app-uapi`](https://github.com/openwrt/luci/tree/master/applications/luci-app-uapi),
+> and OpenWrt builds it with the rest of its LuCI feed. Send changes there as
+> openwrt/luci pull requests, and translate the app on
+> [Weblate](https://hosted.weblate.org/projects/openwrt/).
+>
+> For OpenWrt 25.12, the apk feed of the project keeps serving 1.2.0, the last
+> release of this repository. The app in openwrt/luci is newer: its review there
+> changed the views and the rpcd plugin.
+
 LuCI web interface for [uapi](https://github.com/openwrt-iac/uapi), the native
 REST API for OpenWrt. It is a local config manager: every page reads and writes
 state on the router (uci, the `uapi-token` CLI, marker files) through ubus/rpcd.
